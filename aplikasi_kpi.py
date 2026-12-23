@@ -313,7 +313,9 @@ try:
                 st.plotly_chart(fig_down, use_container_width=True)
 
             st.markdown(f"**📋 Detail Log — {pilihan_facility}**")
-            df_detail = df_filtered[kolom].copy()
+            kolom_hapus = ['Failure Registration', 'Safety Gear', 'Column 1']
+            kolom_detail = [c for c in kolom if c not in kolom_hapus]
+            df_detail = df_filtered[kolom_detail].copy()
             df_detail['No.'] = df_detail['No.'].astype(str).str.replace('.0', '', regex=False)
             st.dataframe(df_detail, use_container_width=True, hide_index=True)
 
