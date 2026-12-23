@@ -13,6 +13,13 @@ st.markdown("""
     <style>
         [data-testid="stSidebar"] {
             background-color: #1e2a3a;
+            min-width: 250px !important;
+            max-width: 250px !important;
+            resize: none !important;
+        }
+        [data-testid="stSidebar"] > div:first-child {
+            min-width: 250px !important;
+            max-width: 250px !important;
         }
         [data-testid="stSidebar"] * {
             color: #ffffff !important;
@@ -363,10 +370,10 @@ try:
         st.subheader("📌 Informasi Aplikasi")
         st.info("""
         **HRM Electrical Facility Abnormality & Maintenance Dashboard**
-        - Versi       : 1.0
-        - Sumber Data : Google Spreadsheet (realtime)
+        - Versi         : 1.0
+        - Sumber Data   : Google Spreadsheet (realtime)
         - Cache Refresh : setiap 5 detik
-        - Framework   : Streamlit + Plotly
+        - Framework     : Streamlit + Plotly
         """)
 
         st.subheader("🔗 Sumber Data")
