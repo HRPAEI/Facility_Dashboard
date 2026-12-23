@@ -78,6 +78,7 @@ with st.sidebar:
 # ── Helper: Load Data ────────────────────────────────────────────
 @st.cache_data(ttl=5)
 def muat_data_baru():
+    st.write(df.columns.tolist())
     tautan_resmi = "https://docs.google.com/spreadsheets/d/1AWMk2xCkLc9_AqjbZQ6DvkGnxiQSVVf9PHMuXM56j50/export?format=csv&gid=0"
     response = requests.get(tautan_resmi, verify=False)
     response.raise_for_status()
