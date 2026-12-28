@@ -260,7 +260,7 @@ try:
 
 
     # ════════════════════════════════════════════════════════════
-    # 🔍 EQUIPMENT BREAKDOWN SEARCH
+    # 🔍  BREAKDOWN SEARCH
     # ════════════════════════════════════════════════════════════
     elif menu == "🔍  Equipment Breakdown Search":
         st.title("🔍 Equipment Breakdown Search by Facility")
