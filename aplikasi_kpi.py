@@ -263,7 +263,7 @@ try:
     # 🔍  BREAKDOWN SEARCH
     # ════════════════════════════════════════════════════════════
     elif menu == "🔍  Breakdown Search":
-        st.title("🔍 Equipment Breakdown Search by Facility")
+        st.title("🔍 Breakdown Search by Facility")
         st.markdown("Pilih facility untuk melihat detail breakdown per equipment.")
         st.markdown("---")
 
